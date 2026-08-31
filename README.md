@@ -27,8 +27,8 @@ Tenho interesse em programação, desenvolvimento web e criação de projetos qu
 
 📫 Contato
 
-<a href="mailto:nicollyalexandrino022@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Contato-profissional?style=for-the-badge&logo=gmail" alt="Gmail"/>
+<a href="https://github.com/n-alexandrino">
+  <img src="https://img.shields.io/badge/GitHub-n--alexandrino?style=for-the-badge&logo=github" alt="GitHub"/>
 </a>
 
 ⸻
