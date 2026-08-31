@@ -1,16 +1,36 @@
-## Hi there 👋
+👩‍💻 Olá! Eu sou a Nicolly Alexandrino
 
-<!--
-**n-alexandrino/n-alexandrino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedora em formação
 
-Here are some ideas to get you started:
+Sou estudante do curso técnico em Desenvolvimento de Sistemas e estou construindo meus conhecimentos na área de tecnologia e desenvolvimento de software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tenho interesse em programação, desenvolvimento web e criação de projetos que me permitam aprender novas tecnologias e evoluir como desenvolvedora.
+
+⸻
+
+🚀 Tecnologias
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,html,css" alt="Python, HTML e CSS"/>
+</p>
+
+⸻
+
+📚 Atualmente
+
+* 🎓 Cursando Técnico em Desenvolvimento de Sistemas
+* 🐍 Aprendendo e praticando Python
+* 🌐 Desenvolvendo conhecimentos em HTML e CSS
+* 🚀 Buscando evoluir constantemente na área de tecnologia
+
+⸻
+
+📫 Contato
+
+<a href="mailto:nicollyalexandrino022@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contato-profissional?style=for-the-badge&logo=gmail" alt="Gmail"/>
+</a>
+
+⸻
+
+✨ Sempre aprendendo, criando e transformando ideias em código.
